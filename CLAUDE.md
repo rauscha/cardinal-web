@@ -1,5 +1,17 @@
 # cardinal-web
 
+**Status 2026-11-30: deferred by Andrew.** Not abandoned; he is not working
+towards a modular setup for now and his current synths suffice. Everything
+is committed and pushed: source on `ccr-81924616-rday09` (draft PR #1),
+deployable site on `pages`, live as test build 0.12 at
+https://andrewrausch.com/cardinal-web/ with the card UI at `/spike-b/`.
+To resume: read this file, then `docs/12-spike-b-results.md` §11 to §13
+for the latest state and the open list (card height, custom displays,
+audio-rate readout, service worker and install manifest for the card
+surface, build tutorials). Rebuilding the engine needs the 40 min
+toolchain setup in `build/build-mini-wasm.sh`; the page-side work
+(`shell/spike-b/`) needs no rebuild.
+
 ## Plan
 Build a private, installable, mobile-first web app (PWA) version of Cardinal
 (https://github.com/DISTRHO/Cardinal): mostly like the official web build,
